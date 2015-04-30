@@ -5,7 +5,7 @@ Welcome to the CA_TermProject wiki!
 
 금주(9주차) 수업 내용입니다.
 
-![syllabys](https://myimg.me/ZiI)
+![syllabys](https://myimg.me/images/2015/04/30/jiFoq9E.png)
 
 
 수업 자료실
